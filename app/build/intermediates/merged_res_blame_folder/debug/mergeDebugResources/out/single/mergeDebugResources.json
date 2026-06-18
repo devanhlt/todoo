@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/drawable_ic_launcher_foreground.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/drawable/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/drawable_ic_launcher_foreground_inset.xml.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/drawable/ic_launcher_foreground_inset.xml"
+    },
+    {
+        "merged": "com.todoo.app-debug-53:/drawable_ic_stat_reminder.xml.flat",
+        "source": "com.todoo.app-main-55:/drawable/ic_stat_reminder.xml"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-debug-53:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/johnny/.gradle/daemon/8.11.1/com.todoo.app-main-55:/mipmap-xxxhdpi/ic_launcher_round.png"
+    }
+]
